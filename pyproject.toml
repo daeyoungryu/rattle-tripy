@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rattle-tripy"
+version = "0.1.0"
+description = "Ear-clipping triangulation of simple integer polygons with area checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+test = ["tripy==1.0.0"]
+
+[tool.setuptools]
+py-modules = ["rattle_tripy"]
+include-package-data = false
